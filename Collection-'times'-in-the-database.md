@@ -7,6 +7,7 @@ Each prayer is defined by the following attributes:
 - **day:** The day of the prayer. It specifies the section in which the prayer appears: 'Shabbat', 'Friday', or 'weekday'.
 
 - **base:** A string indicating the type of base time for the prayer.
+ `base` may be 'week earliest tzeit', 'tzeit', 'candle lighting', 'sunset', 'havdala'.
   - If `base` is "constant", the prayer time is fixed at a specific hour.
     - **hour:** The fixed hour of the prayer (string, format: HH:MM).
   - If `base` is not "constant", the prayer time is calculated based on:
