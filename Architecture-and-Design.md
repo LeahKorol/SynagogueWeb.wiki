@@ -1,2 +1,3 @@
 # High-Level Architecture Diagram
-![D drawio](https://github.com/user-attachments/assets/a1b1978e-7dea-444c-ba46-328db379d380)
+
+![D drawio](https://github.com/user-attachments/assets/23d6c6d4-4ec1-418e-a4b4-7fa73d0a9ebe)
