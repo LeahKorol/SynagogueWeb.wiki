@@ -1,20 +1,7 @@
-## Requirements
+# Welcome to Our Project
 
-- **Logo**: Create one if there isn't already.
-- **Site Colors**: Define the colors for the site.
-- **Homepage**: What should be included?
-  - **Gallery**: Images/Videos (provided by the Gabbai)
-  - **Short Information about the Synagogue**: (provided by the Gabbai)
-  - **Footer with Contact Details**: Including a link to Google Maps.
-- **Schedule**: Which page to place it on, weekdays, Shabbat, and holidays (e.g., sunrise times).
-- **Announcements**: Greetings and announcements.
-- **Upcoming Events**.
-- **Donation Link in Nav**: (Bit and Paybox).
-- **Hall**: Photos, descriptions, contact details.
-- **About and Contact Us**.
-- **Add a Calendar**: Like Google Calendar, to mark classes and upcoming events.
+Our project is the construction of a synagogue site for the Fati Mizrah community.
 
+## The Project's Target
 
-
-
-
+The target of our project is to create a comprehensive and user-friendly online platform for the Fati Mizrah community's synagogue. This platform will provide information about the synagogue, including events, services, and community activities, and offer an easy way for community members to stay connected and informed.
