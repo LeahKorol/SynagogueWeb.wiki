@@ -1,1 +1,2 @@
-[use_case.pdf](https://github.com/user-attachments/files/16256020/use_case.pdf)
+
+![image](https://github.com/user-attachments/assets/9dc81d8d-ba5f-43f2-bb80-202148bca47c)
