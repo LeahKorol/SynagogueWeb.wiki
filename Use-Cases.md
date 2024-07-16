@@ -18,5 +18,6 @@ This use case diagram describes the functionality of a "Synagogue Web" system. T
 ## Firestore Database:
    - Connected to the overall system, likely storing and retrieving data for various functions
 
+## Conclution
 The system is designed for members of a synagogue to access information, make donations, and for administrators to update content.
 It incorporates both informational and transactional features, with a focus on ease of use (e.g., QR code for donations) and security (identity verification for admins).
