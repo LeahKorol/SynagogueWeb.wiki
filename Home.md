@@ -1,4 +1,4 @@
-###Welcome to Our Project! 
+### Welcome to Our Project! 
 Our project is the construction of a synagogue site for the Fati Mizrah community.
 
 ### The Project's Target
