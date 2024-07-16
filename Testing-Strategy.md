@@ -1,5 +1,3 @@
-# Testing Strategy
-
 ## Overview
 
 Recognizing the limitations of exhaustive testing, we focus our efforts strategically on critical areas to ensure a robust and reliable application within our project's time constraints.
