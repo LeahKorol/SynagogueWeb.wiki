@@ -1,5 +1,7 @@
 The database model will be applied with Firebase Firestore. The data will be stored in collections as JSON objects. The representation of these collections will be as follows:
 
+## All collections
+
 about: {
    riendsList: string,
    rules: string
