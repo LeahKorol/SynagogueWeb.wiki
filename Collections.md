@@ -96,7 +96,7 @@ Each prayer is defined by the following attributes:
     - **displayFrom:** The start date (string, format: YYYY-MM-DD).
     - **displayTo:** The end date (string, format: YYYY-MM-DD).
 
-- **deleted:** Optional. Indicates if the prayer is deleted (boolean, true if deleted).
-  - Deleted items should have a status of 'recurring' or 'special'. To delete a prayer permanently, remove it from the database. The `deleted` attribute is for temporary deletions.
+- **cancelled:** Optional. Indicates if the prayer is cancelled (boolean, true if cancelled).
+  - Cancelled items should have a status of 'recurring' or 'special'. To delete a prayer permanently, remove it from the database. The `cancelled` attribute is for temporary deletions.
 
 > **Note:** **If any of the fields are missing, the behavior of the web application will be unexpected.**
