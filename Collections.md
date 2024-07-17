@@ -99,4 +99,12 @@ Each prayer is defined by the following attributes:
 - **cancelled:** Optional. Indicates if the prayer is cancelled (boolean, true if cancelled).
   - Cancelled items should have a status of 'recurring' or 'special'. To delete a prayer permanently, remove it from the database. The `cancelled` attribute is for temporary deletions.
 
+**How to Cancel a Prayer?**
+1. The admin clicks 'cancel for specific dates'.
+2. The admin chooses a range of dates when the default/recurring prayer won't appear.
+3. A new prayer with status 'special' is added to the database. The dates the admin chose are the displayFrom and displayTo fields.
+4. The default/recurring prayer still appears in the database. The web application is designed to not present it on the specific dates that were chosen.
+
+The default/recurring prayer remains in the database to ensure it can be presented outside the specified cancellation dates. The only difference is a special prayer with cancelled: true will be added to handle the temporary removal for the specified dates.
+
 > **Note:** **If any of the fields are missing, the behavior of the web application will be unexpected.**
