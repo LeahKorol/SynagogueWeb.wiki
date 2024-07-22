@@ -4,9 +4,18 @@ Recognizing the limitations of exhaustive testing, we focus our efforts strategi
 
 ## Core Function Testing
 
-Our primary testing focus is on one core function:
+### Primary Testing Focus
 
-**Sign-up/Login**: Verifying seamless user authentication processes.
+Our primary testing focus is on two core functions:
+
+**1. Forms Validation**:
+* Ensure that the admin can enter information in the forms and that the information is validated correctly (numbers, letters, dates, etc.).
+
+* Verify that the information entered by the admin is processed and stored in Firebase as JavaScript objects.
+
+**2. Time Display Accuracy:**
+
+* Verify that times & events are displayed correctly for various times of the year, including holidays and other significant dates.
 
 ## Smart Testing Approach
 
@@ -20,8 +29,7 @@ To optimize efficiency without compromising coverage, we've combined test cases 
 Beyond structured testing, we engage in Freestyle Testing:
 
 - **Inclusive Feedback**: All stakeholders, team members, clients, and external users contribute valuable feedback.
-- **Issue Tracking**: Use GitHub Issues to document encountered errors, suggestions, and improvements throughout the development lifecycle.
 
 ## Conclusion
 
-Our approach blends focused testing on critical functionalities with automated unit tests and inclusive freestyle testing to ensure a high-quality website aligned with project goals and timelines.
+Our approach blends focused testing on critical functionalities with unit tests and inclusive freestyle testing to ensure a high-quality website aligned with project goals and timelines.
