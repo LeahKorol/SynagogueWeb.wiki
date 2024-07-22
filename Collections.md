@@ -59,21 +59,13 @@ lessonsActivities: {
 times: {
    base: string,
    day: string,
-   delta: string,
    status: string,
-   tag: string,
-   title: string
-}
-
-weekdayTimes: {
-   always: boolean,
-   endDate: string,
-   startDate: string,
-   time: string,
    title: string
 }
 
 ## Prayer Structure
+
+The prayers are stored in the `times` collection.
 
 Each prayer is defined by the following attributes:
 
