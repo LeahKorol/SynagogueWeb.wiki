@@ -1,5 +1,4 @@
-
-![image](https://github.com/user-attachments/assets/9dc81d8d-ba5f-43f2-bb80-202148bca47c)
+![use_case](https://github.com/user-attachments/assets/7efc4eba-db22-4674-94cc-eec157d85ee7)
 
 This use case diagram describes the functionality of a "Synagogue Web" system. The diagram shows three main actors interacting with the system: User, Admin, and Payment System. Additionally, there's a Firestore Database connected to the system. Here's a breakdown of the use cases:
 
